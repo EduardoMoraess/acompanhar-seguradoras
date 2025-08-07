@@ -1,0 +1,37 @@
+==> 🧠 ==>RESUMO FUNCIONAL DO CÓDIGO<==
+
+✅ 1.Gerenciamento de Notas com Prioridade;
+
+=>! O usuário escreve uma nota e escolhe uma prioridade: `Manhã`, `Tarde` ou `Noite`.
+=>Ao clicar em "Adicionar", a nota é salva com:
+
+   Texto
+   Prioridade selecionada;
+   Hora atual;
+---------------------------------------------------------------------------------------------
+✅ 2.Notas são exibidas na tela**
+
+=> Cada nota aparece com:
+
+   Prioridade;
+   Texto;
+   Hora em que foi adicionada;
+   Botões de ações:
+
+    Copiar o texto da nota;
+    Compartilhar (via navegador, se suportado);
+    Excluir a nota
+
+==>✅ 3. **Salvar todas as notas em um arquivo `.txt`**
+
+=>Botão “**Salvar em TXT**” permite baixar um arquivo com todas as notas formatadas;
+=>Isso é feito sem banco de dados, usando um arquivo de texto simples gerado na hora com JavaScript;
+
+--------------------------------------------------------------------------------------------------------
+
+==> 🔧 Tecnologias/Recursos usados
+
+=> `Blob` + `URL.createObjectURL()` → para criar e baixar o `.txt`;
+=> `navigator.clipboard.writeText()` → para copiar texto;
+=> `navigator.share()` → para compartilhar (em dispositivos que suportam);
+=> DOM Manipulation (JS puro) → para criar, exibir e interagir com as notas na página;

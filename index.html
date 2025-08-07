@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verificar Coisas</title>
+  <link rel="stylesheet" href="/src/css/style.css">
+</head>
+
+<body id="body">
+
+  <section>
+    <div class="logo">
+      <!--<img class="img" src="/src/img/gamalogo.png" alt="logo">-->
+    </div>
+  </section>
+
+  <div class="container">
+    <h1 class="title">
+      Verificar Seguradoras
+    </h1>
+
+    <textarea class="text" id="noteInput" placeholder="Digite uma nota..."></textarea>
+
+    <div class="priority-container">
+
+      <button class="priority-button horario" data-priority="Manhã">
+        Manhã
+      </button>
+
+      <button class="priority-button selected horario" data-priority="Tarde">
+        Tarde
+      </button>
+
+      <button class="priority-button horario" data-priority="Noite">
+        Noite
+      </button>
+
+    </div>
+
+    <button class="btn" id="addNoteButton">Adicionar Nota</button>
+    <button class="salve-txt" id="saveToFileButton">Salvar em TXT</button>
+    <button class="xls" id="saveToXlsButton">Salvar como XLS</button>
+
+
+
+    <div id="notesContainer" class="notes-container"></div>
+  </div>
+
+  <script src="/src/js/main.js"></script>
+</body>
+
+</html>
